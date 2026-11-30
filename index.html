@@ -9,6 +9,40 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <style>
+
+/* Custom Yellow Scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a;
+    border-left: 1px solid #242424;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        180deg,
+        #ffe566,
+        #ffc400,
+        #d99b00
+    );
+    border-radius: 20px;
+    border: 3px solid #0a0a0a;
+    transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #fff000;
+    box-shadow: 0 0 12px #ffd000;
+}
+
+/* Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #ffc400 #0a0a0a;
+}
+
         /* --- المتغيرات الأساسية --- */
         :root {
             --primary: #FFD700;
